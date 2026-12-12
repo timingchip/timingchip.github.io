@@ -121,10 +121,9 @@
         '<nav class="tabs" aria-label="部門">' + tabs + "</nav>" +
         '<div class="search" id="sbox" hidden><input id="q" type="search" placeholder="名前・国" autocomplete="off" aria-label="名前・国で探す"></div>' +
         '<div class="strip"><span id="count"></span><span class="grow"></span>' +
-        '<select id="wave" aria-label="出走"><option value="">全出走</option>' +
-        waves.map(function (k) { var p = k.split("|"); return '<option value="' + k + '">' + startLabel({ date: p[0], time: p[1] }) + "</option>"; }).join("") + "</select>" +
-        '<select id="ag" aria-label="年齢区分"><option value="">全年齢</option>' +
-        ags.map(function (g) { return "<option>" + esc(g) + "</option>"; }).join("") + "</select></div>" +
+        '<button type="button" class="pick" id="waveBtn">全出走</button>' +
+        '<button type="button" class="pick" id="agBtn">全年齢</button></div>' +
+        '<div class="opts" id="opts" hidden></div>' +
         '<ol class="list" id="list"></ol>' +
         (has ? '<p class="note">' + esc(d.notice || "") + " 出典：" + esc(d.source) + "　HYROX公式とは関係のない個人ツールです。</p>" : "");
       var cur = app.querySelector('.tab[aria-current="true"]');
@@ -134,28 +133,63 @@
       var byPb = athletes.slice().sort(function (a, b) { return (a.pb === null) - (b.pb === null) || a.pb - b.pb; });
       byPb.forEach(function (a, i) { a.pos = a.pb === null ? "" : i + 1; });
 
+      // 行は最初に1回だけ作る。絞り込みは表示・非表示の切り替えだけ（作り直さない）
+      var listEl = document.getElementById("list"), countEl = document.getElementById("count");
+      listEl.innerHTML = byPb.length ? byPb.map(function (a, i) {
+        return '<li><button type="button" class="row" data-i="' + i + '">' +
+          '<span class="pos">' + a.pos + "</span>" + flagImg(a.country) +
+          '<span class="title">' + esc(a.name) + "</span>" +
+          '<span class="start">' + startLabel(a.start) + "</span>" +
+          (a.pb === null ? '<span class="time none">記録なし</span>' : '<span class="time">' + digits(fmt(a.pb)) + "</span>") +
+          "</button></li>";
+      }).join("") + '<li class="empty" id="none" hidden>当てはまる選手がいません。</li>' : '<li class="empty">' + (has ? "当てはまる選手がいません。" : "準備中") + "</li>";
+      var lis = listEl.children;
+      byPb.forEach(function (a) { a.key = (a.name + " " + a.reg + " " + a.country).toLowerCase(); });
+      var none = document.getElementById("none");
+
       function render() {
-        var q = state.q.trim().toLowerCase();
-        var rows = byPb.filter(function (a) {
-          if (state.ag && a.ag !== state.ag) return false;
-          if (state.wave && a.startKey !== state.wave) return false;
-          return !q || (a.name + " " + a.reg + " " + a.country).toLowerCase().indexOf(q) >= 0;
-        });
-        document.getElementById("count").textContent = rows.length + "人";
-        document.getElementById("list").innerHTML = rows.length ? rows.map(function (a) {
-          var open = state.open === a.reg;
-          var hist = !open ? "" :
-            '<div class="history"><table>' + a.races.slice().sort(function (x, y) { return x.sec - y.sec; }).map(function (r) {
-              return '<tr class="' + (r.sec === a.pb ? "best" : "") + '"><td>' + fmt(r.sec) + "</td><td>" + (r.rank ? r.rank + "位" : "—") + "</td><td>" + esc(place(r.event, ev.abbr)) + "</td></tr>";
-            }).join("") + "</table></div>";
-          return '<li><button type="button" class="row" data-reg="' + esc(a.reg) + '" aria-expanded="' + open + '">' +
-            '<span class="pos">' + a.pos + "</span>" + flagImg(a.country) +
-            '<span class="title">' + esc(a.name) + "</span>" +
-            '<span class="start">' + startLabel(a.start) + "</span>" +
-            (a.pb === null ? '<span class="time none">記録なし</span>' : '<span class="time" aria-label="' + fmt(a.pb) + '">' + digits(fmt(a.pb)) + "</span>") +
-            "</button>" + hist + "</li>";
-        }).join("") : '<li class="empty">' + (has ? "当てはまる選手がいません。" : "準備中") + "</li>";
+        var q = state.q.trim().toLowerCase(), n = 0;
+        for (var i = 0; i < byPb.length; i++) {
+          var a = byPb[i];
+          var show = !(state.ag && a.ag !== state.ag) && !(state.wave && a.startKey !== state.wave) && (!q || a.key.indexOf(q) >= 0);
+          if (lis[i].hidden === show) lis[i].hidden = !show;
+          if (show) n++;
+        }
+        countEl.textContent = n + "人";
+        if (none) none.hidden = n > 0;
       }
+      function histHtml(a) {
+        return '<div class="history"><table>' + a.races.slice().sort(function (x, y) { return x.sec - y.sec; }).map(function (r) {
+          return '<tr class="' + (r.sec === a.pb ? "best" : "") + '"><td>' + fmt(r.sec) + "</td><td>" + (r.rank ? r.rank + "位" : "—") + "</td><td>" + esc(place(r.event, ev.abbr)) + "</td></tr>";
+        }).join("") + "</table></div>";
+      }
+
+      // 出走・年齢の選択肢は、押したらその場ですぐ下に並べる（OSの選択画面を使わない）
+      var opts = document.getElementById("opts"), waveBtn = document.getElementById("waveBtn"), agBtn = document.getElementById("agBtn");
+      var sets = {
+        wave: [["", "全出走"]].concat(waves.map(function (k) { var p = k.split("|"); return [k, startLabel({ date: p[0], time: p[1] })]; })),
+        ag: [["", "全年齢"]].concat(ags.map(function (g) { return [g, g]; }))
+      };
+      var openKey = null;
+      function showOpts(key) {
+        if (openKey === key) { openKey = null; opts.hidden = true; return; }
+        openKey = key;
+        opts.innerHTML = sets[key].map(function (o, i) {
+          return '<button type="button" class="opt' + (state[key] === o[0] ? " on" : "") + '" data-i="' + i + '">' + esc(o[1]) + "</button>";
+        }).join("");
+        opts.hidden = false;
+      }
+      waveBtn.addEventListener("click", function () { showOpts("wave"); });
+      agBtn.addEventListener("click", function () { showOpts("ag"); });
+      opts.addEventListener("click", function (e) {
+        var b = e.target.closest(".opt");
+        if (!b) return;
+        var o = sets[openKey][+b.dataset.i];
+        state[openKey] = o[0];
+        (openKey === "wave" ? waveBtn : agBtn).textContent = o[1];
+        openKey = null; opts.hidden = true;
+        render();
+      });
 
       document.getElementById("sbtn").addEventListener("click", function () {
         var box = document.getElementById("sbox");
@@ -165,13 +199,13 @@
         else { state.q = ""; document.getElementById("q").value = ""; render(); }
       });
       document.getElementById("q").addEventListener("input", function (e) { state.q = e.target.value; render(); });
-      document.getElementById("ag").addEventListener("change", function (e) { state.ag = e.target.value; render(); });
-      document.getElementById("wave").addEventListener("change", function (e) { state.wave = e.target.value; render(); });
-      document.getElementById("list").addEventListener("click", function (e) {
+      listEl.addEventListener("click", function (e) {
         var btn = e.target.closest(".row");
         if (!btn) return;
-        state.open = state.open === btn.dataset.reg ? null : btn.dataset.reg;
-        render();
+        var li = btn.parentNode, h = li.querySelector(".history");
+        if (h) { li.removeChild(h); btn.setAttribute("aria-expanded", "false"); return; }
+        li.insertAdjacentHTML("beforeend", histHtml(byPb[+btn.dataset.i]));
+        btn.setAttribute("aria-expanded", "true");
       });
       render();
       window.scrollTo(0, 0);
