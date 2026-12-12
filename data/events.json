@@ -1,0 +1,122 @@
+{
+  "updated": "2026-12-12",
+  "events": [
+    {
+      "id": "kuala-lumpur-2026",
+      "name": "Kuala Lumpur 2026",
+      "dates": "12/10–12/13",
+      "divisions": [
+        "pro-men"
+      ],
+      "flag": "my"
+    },
+    {
+      "id": "paris-2026",
+      "name": "Paris 2026",
+      "dates": "12/12–12/20",
+      "divisions": [],
+      "flag": "fr"
+    },
+    {
+      "id": "stockholm-2026",
+      "name": "Stockholm 2026",
+      "dates": "12/10–12/13",
+      "divisions": [],
+      "flag": "se"
+    },
+    {
+      "id": "frankfurt-2026",
+      "name": "Frankfurt 2026",
+      "dates": "12/10–12/13",
+      "divisions": [],
+      "flag": "de"
+    },
+    {
+      "id": "melbourne-2026",
+      "name": "Melbourne 2026",
+      "dates": "12/9–12/13",
+      "divisions": [],
+      "flag": "au"
+    },
+    {
+      "id": "nashville-2026",
+      "name": "Nashville 2026",
+      "dates": "12/9–12/13",
+      "divisions": [],
+      "flag": "us"
+    }
+  ],
+  "divisions": [
+    {
+      "id": "pro-men",
+      "label": "Pro Men"
+    },
+    {
+      "id": "pro-women",
+      "label": "Pro Women"
+    },
+    {
+      "id": "open-men",
+      "label": "Open Men"
+    },
+    {
+      "id": "open-women",
+      "label": "Open Women"
+    },
+    {
+      "id": "doubles-men",
+      "label": "Doubles Men"
+    },
+    {
+      "id": "doubles-women",
+      "label": "Doubles Women"
+    },
+    {
+      "id": "doubles-mixed",
+      "label": "Doubles Mixed"
+    }
+  ],
+  "abbr": {
+    "Kuala Lumpur": "KUL",
+    "Hong": "HKG",
+    "Chiba": "CHB",
+    "Chicago": "CHI",
+    "Chengdu": "CTU",
+    "Sanya": "SYX",
+    "Sankt": "SGA",
+    "Abu Dhabi": "AUH",
+    "Mexico City": "MEX",
+    "London Excel": "LON",
+    "Singapur": "SIN",
+    "Taipeh": "TAI",
+    "Köln": "KOL",
+    "World": "WC",
+    "EMEA": "EMEA",
+    "APAC": "APAC",
+    "AMERICAS": "AMER",
+    "HYROX": "HYROX",
+    "?": "不明",
+    "Shenzhen": "SZX",
+    "Shanghai": "SHA",
+    "Stockholm": "STO",
+    "Stuttgart": "STU",
+    "Barcelona": "BCN",
+    "Bangkok": "BKK",
+    "Berlin": "BER",
+    "Beijing": "BJS",
+    "Bengaluru": "BLR",
+    "Manchester": "MAN",
+    "Malaga": "AGP",
+    "Marseille": "MRS",
+    "Maastricht": "MST",
+    "Hamburg": "HAM",
+    "Hannover": "HAJ",
+    "Birmingham": "BHX",
+    "Bilbao": "BIO",
+    "Bologna": "BLQ",
+    "Bordeaux": "BOD",
+    "Boston": "BOS",
+    "Brisbane": "BNE",
+    "Budapest": "BUD"
+  }
+}
