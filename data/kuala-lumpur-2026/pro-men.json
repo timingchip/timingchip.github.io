@@ -1,0 +1,3858 @@
+{
+ "event": "2026 Kuala Lumpur",
+ "division": "Pro Men",
+ "raceDate": "2026-12-11",
+ "source": "results.hyrox.com（2026-12-12 取得）",
+ "notice": "12/11のレース結果（完走234人）から作成。PBは Pro Men の記録だけで集計。過去の大会は順位が取れていないものがあります。",
+ "fields": [
+  "name",
+  "country",
+  "ageGroup",
+  "time",
+  "rank"
+ ],
+ "startDate": "2026-12-11",
+ "startTimes": {
+  "Ploj, Alen": "09:40",
+  "Heck, Gabriel": "09:40",
+  "Pareja, Alberto": "09:40",
+  "Algret, Pierre": "09:40",
+  "TUCK, LEE": "09:40",
+  "Page, Cameron": "09:40",
+  "Rutten, Tyler": "09:40",
+  "Graham, Jamieson": "09:40",
+  "Kuroyanagi, Kazuma": "09:40",
+  "Gough, Samuel": "09:40",
+  "Vrublevskyi, Maksym": "09:40",
+  "Vogeley, Max-Ludwig": "09:40",
+  "Tjandra, Standy": "09:40",
+  "KIM, MOONGYU": "09:50",
+  "Zulkifli, Fathurrahman": "09:40",
+  "王, 瑟": "09:40",
+  "Ng, Wai Ka": "09:40",
+  "Davaasuren, Altanbagana": "10:00",
+  "Khublaryan, Davit": "09:50",
+  "Peruzzo, Tiago": "09:40",
+  "Mohd Pittli, Mohd Saddam": "09:40",
+  "Gayer, Patrick": "09:40",
+  "Grandjouan, Maël": "09:40",
+  "Lutz, Marcel": "09:40",
+  "Kelly, Joseph": "09:40",
+  "Akanoa, Cody": "09:40",
+  "Coomber Pill, Tyler": "09:40",
+  "Graser, Lukas": "09:40",
+  "Hardy, Kendrick": "09:50",
+  "Kudo, Taishiro": "09:50",
+  "Sandomenico, Alessandro": "10:00",
+  "Mazhar, Aly": "09:40",
+  "Chacon, Louis": "10:00",
+  "Elliott, Aaron": "09:50",
+  "Weir, Mikey": "10:00",
+  "石田, 顕一": "09:50",
+  "Saidani, Tanguy": "09:50",
+  "Thongprathum, Suthiphong": "10:10",
+  "Jung, Wonjoon": "09:40",
+  "CHOI, MINHO": "09:50",
+  "Gaydon, James Richard": "09:50",
+  "Martin, Bill": "09:40",
+  "Jamal, Iskandar": "09:50",
+  "BONG, JORDAN TZE LUN": "09:40",
+  "Surin, Roman": "10:00",
+  "Ng, Darren": "09:40",
+  "Gunawan, Greg Gonzalles": "09:50",
+  "Tan, Jaw Tzuu": "10:10",
+  "Dunn, Nick": "09:50",
+  "Rosario, Alex gabriel": "09:40",
+  "Kaneko, Taishi": "09:40",
+  "Dirscherl, Christian": "09:50",
+  "Fischer, Dominik": "09:50",
+  "Chanhom, Jeremy": "09:50",
+  "Kawashima, Masahiro": "09:50",
+  "Lim, Melvin": "10:00",
+  "Ongkowijaya, Sebastian": "09:50",
+  "Hruska, Tomas": "09:50",
+  "Bolzico, Nico": "09:50",
+  "Tran Huu Long, Vu": "10:00",
+  "Katene, Jordan": "09:50",
+  "Gay, Dalston": "10:00",
+  "Koh, Chuan Hock": "09:50",
+  "Kamikawa, Eiichiro": "09:50",
+  "Pandrya, Kevin Adinata": "09:50",
+  "Yamada, Wataru": "10:10",
+  "Abas, Amirul": "09:50",
+  "Porle, Brandon": "09:50",
+  "Verdiaz, Viro": "09:50",
+  "Cheong, Kam Lee": "09:40",
+  "Negara, Nyoman Dicky Surya": "10:30",
+  "Santos, Spencer": "09:50",
+  "Masse, Kevin": "10:30",
+  "Tan, Jun Zhi": "10:30",
+  "Rakas, Bilal": "10:10",
+  "Wiechert, Michael": "10:00",
+  "Bramastana, Rama Astra": "09:50",
+  "Nguyen, Tuan": "10:10",
+  "罗, 文海": "10:00",
+  "wong, chun yin": "10:00",
+  "WAH, JIA WEI": "10:30",
+  "Le, Marc": "10:00",
+  "Phan, Ji Shawn": "10:00",
+  "mohamed, aziz": "10:30",
+  "Iskandar, Saiful": "10:20",
+  "Tan, Wooi Keat": "10:20",
+  "Chew, Jing Yu": "10:00",
+  "ONG, YI PING": "09:50",
+  "Dias, Shaan": "09:40",
+  "Aris, Khai": "10:20",
+  "Zahid, Ahmad": "10:10",
+  "Radzi, Naim": "10:00",
+  "Kwong, Der Yaw": "10:20",
+  "Olechnowski, Marcel": "10:20",
+  "Fitri, Mohd": "09:50",
+  "Liew, Xian": "09:50",
+  "Syafieq, Mohd": "10:30",
+  "Pam, Zhen Shen": "09:50",
+  "Pomford, Phil": "09:50",
+  "Portilha, ANDRE": "10:20",
+  "Razali, Amin": "10:30",
+  "Khoo, Kian Yaik": "10:20",
+  "zhang, darren": "10:10",
+  "Shimada, Keishi": "10:10",
+  "Wongkham, Waruphong": "10:30",
+  "Lee, Max": "10:00",
+  "ONG, CHEE MANG": "10:30",
+  "Gusmanto, Andi": "09:50",
+  "Tee, Gary": "10:00",
+  "Windoe, Augustinus": "10:10",
+  "Franciscus, Timo": "10:20",
+  "A/L Edwin Soundarajh, Edmond Rawin": "09:40",
+  "Hong, Joseph Jun hang": "10:00",
+  "Chia, Chek Wei": "10:20",
+  "Shiyi, Lin": "10:10",
+  "Pedevilla, Mark": "10:20",
+  "Aaron Steel, Alex": "09:50",
+  "Mahbob, Mohamad Iskandar": "10:30",
+  "Lai, Nicholas": "09:50",
+  "Abd Hamid, Abd Hanif": "09:50",
+  "Yap, Choon Hooi": "10:30",
+  "Korbel, Karsten": "10:20",
+  "Chia, Zacharias": "10:00",
+  "LIU, ZHIYONG": "10:30",
+  "Tam Chee Yuan, Justin": "10:10",
+  "Yong, Leung Kwong Richard": "10:20",
+  "Khairudin, Johan Amirul": "10:10",
+  "Bin Mohamad Pisol, Mohamad Taufiq": "10:20",
+  "Syafiq, Aqrabin": "10:30",
+  "Al sadat, Alif": "10:00",
+  "Munir, Fadzeel": "10:00",
+  "Ang, Shaw Hong": "09:50",
+  "YASIN, AFIQ": "09:40",
+  "Ezmir, Ezzat": "10:00",
+  "Hu, William": "10:20",
+  "Aoyama, Yuichi": "10:20",
+  "Noordin, Hakimi": "10:30",
+  "Choo, Kin Huat": "10:20",
+  "Tan, Chit Sian": "10:30",
+  "Muhammad, Ammierul": "10:00",
+  "Chan Min, Aung": "10:00",
+  "Suwarno, Pribadi": "10:30",
+  "Lim, Chuin Sien": "10:20",
+  "TAN, JIN HAN": "10:10",
+  "Ip, Curtis": "10:20",
+  "Chhun, David": "10:20",
+  "Rahardjo, Ryan": "10:30",
+  "CHAU, TECK YEOW": "10:20",
+  "Nyam, Jeremy": "10:30",
+  "Lim, Kee Kiat": "10:10",
+  "Sue, Yung Jen": "10:10",
+  "Muharam, Irvan": "09:50",
+  "Faliq, Mohamad Faliq": "09:50",
+  "Mohammad, Ahmad shah mirza": "10:30",
+  "Wong, Clement": "10:10",
+  "Zakaria, Muhamad Syukor": "10:00",
+  "Rahman, Hafiz": "10:00",
+  "Bao, Rongxin": "10:20",
+  "Shafiee, Salman": "10:30",
+  "PING SENG, KEE": "10:00",
+  "Azhari, Muhammad Faris": "10:20",
+  "RAMLI, RANDY": "10:10",
+  "Sholeh, Muhamad": "10:30",
+  "Low, Kenneth": "10:30",
+  "Saret, Amiel Gavin": "10:30",
+  "Manjit Singh, Arjan Singh": "10:30",
+  "Fernando, Timmie": "10:10",
+  "Tuah, Saiful": "10:10",
+  "Sharill, Haziq Emieril": "10:20",
+  "AZRI, TAUFIK": "10:20",
+  "SOH, CHEE HONG": "10:30",
+  "RAHMAN, SOFIAN": "10:30",
+  "Saim, Syahmi": "10:30",
+  "Alfornandy, Kevin": "10:20",
+  "Poh, Jerry Cheng Joo": "10:10",
+  "Tsang, Douglas": "10:30",
+  "Ahmad Fadzil, Ahmad Zhafri": "10:10",
+  "Pang, Rong Qian": "10:00",
+  "Mongkolsuksri, Meepoom": "10:30",
+  "Abdullah, Helmi": "09:40",
+  "AKMAL, ZAFRI": "10:00",
+  "Salassa, Maico": "10:30",
+  "Boarotto, Ricardo": "10:10",
+  "Shahrizam, Fadlan Amirul": "10:00",
+  "Ngeow, Nicholas": "10:30",
+  "Chong, Maximilian Vui Liang": "10:10",
+  "LIM, MING HUI VINCENT": "10:00",
+  "Loo, Hoi Loong": "10:00",
+  "Joseph, Benjamin": "10:20",
+  "Kee, Huai liang": "09:40",
+  "Tan, Danial": "10:10",
+  "Yong Zhong, Wong": "10:20",
+  "Danial, Adam": "10:20",
+  "Teo, Wei Yang": "10:10",
+  "NG, YOON SIN": "09:50",
+  "Bakare, Ahmed": "10:00",
+  "Talha, Kamarul": "10:30",
+  "Quezon, Adam": "10:00",
+  "CHUNG, DERRICK": "10:20",
+  "Yeo, Zee": "10:30",
+  "Ali, Ariffin": "10:20",
+  "Ting, Yonghan": "10:10",
+  "Mohamad Zin, Muhammad Khairi": "09:50",
+  "Ng, Choon Yean": "10:10",
+  "Shahul Hameed, Muhammad Irfan": "10:10",
+  "Siew, Wai Loong": "10:30",
+  "Azman, Rashidy": "10:20",
+  "Wan Abu Bakar, Wan Kamal Azlan": "10:10",
+  "SAADON, ISKANDAR": "10:30",
+  "Mohd Noh, Ameer Aqif": "10:10",
+  "Ng, Choon Keith": "10:30",
+  "Chiang, Chun Wai": "10:20",
+  "azam, azim": "10:10",
+  "Siang Hui, Vincent Chia": "10:30",
+  "Tan, Chin Sik": "10:10",
+  "Ahmad, Ariff": "10:00",
+  "Mahdar, Muhammad Ali Bin": "10:10",
+  "Sim Hong Heng, Lionel": "10:10",
+  "Heng, T": "10:20",
+  "Teoh, Alexander": "10:10",
+  "Nathanael, Nathanael": "10:30",
+  "CHUAN, HUI HOO": "10:10",
+  "udin, deni": "10:30",
+  "SUFFREE, FAIZ": "10:20",
+  "Terence, Ang Yang Ding": "10:20",
+  "BIN AZMI, MUHAMMAD FIRDAUS": "10:20",
+  "SHIRAISHI, NAOHITO": "10:30",
+  "Sayed Iskandar, Sayed Daniel": "10:10",
+  "Haji Abdul Rahman, Mohammad Zul Hijrah": "10:10",
+  "Aizat, Adhwa": "10:20",
+  "Tee, Kevin": "10:10",
+  "Lim, C H": "10:10",
+  "BIN AHMAD SHAMSUL BAHARIN, AMIRUL HAKIM": "10:10",
+  "BIN KAMARUDIN, AMAR YASIER": "10:20"
+ },
+ "athletes": [
+  [
+   "Ploj, Alen",
+   "SLO",
+   "30-34",
+   "00:55:46",
+   1
+  ],
+  [
+   "Heck, Gabriel",
+   "USA",
+   "30-34",
+   "00:57:11",
+   2
+  ],
+  [
+   "Pareja, Alberto",
+   "ESP",
+   "30-34",
+   "00:57:34",
+   3
+  ],
+  [
+   "Algret, Pierre",
+   "FRA",
+   "30-34",
+   "00:58:07",
+   4
+  ],
+  [
+   "TUCK, LEE",
+   "MAS",
+   "35-39",
+   "00:59:39",
+   5
+  ],
+  [
+   "Page, Cameron",
+   "AUS",
+   "35-39",
+   "01:00:15",
+   6
+  ],
+  [
+   "Rutten, Tyler",
+   "GBR",
+   "30-34",
+   "01:00:17",
+   7
+  ],
+  [
+   "Graham, Jamieson",
+   "NZL",
+   "16-24",
+   "01:02:32",
+   8
+  ],
+  [
+   "Kuroyanagi, Kazuma",
+   "JPN",
+   "25-29",
+   "01:02:35",
+   9
+  ],
+  [
+   "Gough, Samuel",
+   "GBR",
+   "30-34",
+   "01:02:50",
+   10
+  ],
+  [
+   "Vrublevskyi, Maksym",
+   "UKR",
+   "30-34",
+   "01:03:00",
+   11
+  ],
+  [
+   "Vogeley, Max-Ludwig",
+   "GER",
+   "25-29",
+   "01:03:29",
+   12
+  ],
+  [
+   "Tjandra, Standy",
+   "INA",
+   "25-29",
+   "01:04:40",
+   13
+  ],
+  [
+   "KIM, MOONGYU",
+   "KOR",
+   "25-29",
+   "01:04:42",
+   14
+  ],
+  [
+   "Zulkifli, Fathurrahman",
+   "BRU",
+   "16-24",
+   "01:04:43",
+   15
+  ],
+  [
+   "王, 瑟",
+   "CHN",
+   "40-44",
+   "01:04:46",
+   16
+  ],
+  [
+   "Ng, Wai Ka",
+   "HKG",
+   "30-34",
+   "01:04:57",
+   17
+  ],
+  [
+   "Davaasuren, Altanbagana",
+   "MGL",
+   "25-29",
+   "01:05:17",
+   18
+  ],
+  [
+   "Khublaryan, Davit",
+   "GBR",
+   "16-24",
+   "01:05:17",
+   19
+  ],
+  [
+   "Peruzzo, Tiago",
+   "BRA",
+   "40-44",
+   "01:05:27",
+   20
+  ],
+  [
+   "Mohd Pittli, Mohd Saddam",
+   "MAS",
+   "35-39",
+   "01:05:59",
+   21
+  ],
+  [
+   "Gayer, Patrick",
+   "GER",
+   "40-44",
+   "01:06:16",
+   22
+  ],
+  [
+   "Grandjouan, Maël",
+   "FRA",
+   "16-24",
+   "01:06:33",
+   23
+  ],
+  [
+   "Lutz, Marcel",
+   "SUI",
+   "45-49",
+   "01:06:48",
+   24
+  ],
+  [
+   "Kelly, Joseph",
+   "NZL",
+   "35-39",
+   "01:06:58",
+   25
+  ],
+  [
+   "Akanoa, Cody",
+   "COK",
+   "35-39",
+   "01:07:00",
+   26
+  ],
+  [
+   "Coomber Pill, Tyler",
+   "AUS",
+   "25-29",
+   "01:07:05",
+   27
+  ],
+  [
+   "Graser, Lukas",
+   "GER",
+   "30-34",
+   "01:07:40",
+   28
+  ],
+  [
+   "Hardy, Kendrick",
+   "INA",
+   "25-29",
+   "01:07:48",
+   29
+  ],
+  [
+   "Kudo, Taishiro",
+   "JPN",
+   "30-34",
+   "01:07:52",
+   30
+  ],
+  [
+   "Sandomenico, Alessandro",
+   "ITA",
+   "45-49",
+   "01:07:57",
+   31
+  ],
+  [
+   "Mazhar, Aly",
+   "EGY",
+   "35-39",
+   "01:08:04",
+   32
+  ],
+  [
+   "Chacon, Louis",
+   "FRA",
+   "25-29",
+   "01:08:29",
+   33
+  ],
+  [
+   "Elliott, Aaron",
+   "NZL",
+   "30-34",
+   "01:08:48",
+   34
+  ],
+  [
+   "Weir, Mikey",
+   "GBR",
+   "35-39",
+   "01:09:08",
+   35
+  ],
+  [
+   "石田, 顕一",
+   "JPN",
+   "30-34",
+   "01:09:12",
+   36
+  ],
+  [
+   "Saidani, Tanguy",
+   "FRA",
+   "30-34",
+   "01:09:20",
+   37
+  ],
+  [
+   "Thongprathum, Suthiphong",
+   "THA",
+   "25-29",
+   "01:09:23",
+   38
+  ],
+  [
+   "Jung, Wonjoon",
+   "KOR",
+   "30-34",
+   "01:09:29",
+   39
+  ],
+  [
+   "CHOI, MINHO",
+   "KOR",
+   "35-39",
+   "01:09:41",
+   40
+  ],
+  [
+   "Gaydon, James Richard",
+   "GBR",
+   "35-39",
+   "01:09:45",
+   41
+  ],
+  [
+   "Martin, Bill",
+   "GBR",
+   "45-49",
+   "01:10:23",
+   42
+  ],
+  [
+   "Jamal, Iskandar",
+   "MAS",
+   "30-34",
+   "01:10:59",
+   43
+  ],
+  [
+   "BONG, JORDAN TZE LUN",
+   "MAS",
+   "30-34",
+   "01:11:01",
+   44
+  ],
+  [
+   "Surin, Roman",
+   "",
+   "35-39",
+   "01:11:17",
+   45
+  ],
+  [
+   "Ng, Darren",
+   "SIN",
+   "35-39",
+   "01:11:21",
+   46
+  ],
+  [
+   "Gunawan, Greg Gonzalles",
+   "INA",
+   "30-34",
+   "01:11:51",
+   47
+  ],
+  [
+   "Tan, Jaw Tzuu",
+   "MAS",
+   "30-34",
+   "01:11:54",
+   48
+  ],
+  [
+   "Dunn, Nick",
+   "IRL",
+   "50-54",
+   "01:12:05",
+   49
+  ],
+  [
+   "Rosario, Alex gabriel",
+   "PHI",
+   "35-39",
+   "01:12:34",
+   50
+  ],
+  [
+   "Kaneko, Taishi",
+   "JPN",
+   "16-24",
+   "01:13:02",
+   51
+  ],
+  [
+   "Dirscherl, Christian",
+   "GER",
+   "45-49",
+   "01:13:38",
+   52
+  ],
+  [
+   "Fischer, Dominik",
+   "GER",
+   "35-39",
+   "01:13:47",
+   53
+  ],
+  [
+   "Chanhom, Jeremy",
+   "THA",
+   "16-24",
+   "01:13:50",
+   54
+  ],
+  [
+   "Kawashima, Masahiro",
+   "JPN",
+   "40-44",
+   "01:14:03",
+   55
+  ],
+  [
+   "Lim, Melvin",
+   "SIN",
+   "30-34",
+   "01:14:04",
+   56
+  ],
+  [
+   "Ongkowijaya, Sebastian",
+   "INA",
+   "25-29",
+   "01:14:26",
+   57
+  ],
+  [
+   "Hruska, Tomas",
+   "CZE",
+   "50-54",
+   "01:14:45",
+   58
+  ],
+  [
+   "Bolzico, Nico",
+   "PHI",
+   "40-44",
+   "01:15:06",
+   59
+  ],
+  [
+   "Tran Huu Long, Vu",
+   "VIE",
+   "25-29",
+   "01:15:44",
+   60
+  ],
+  [
+   "Katene, Jordan",
+   "NZL",
+   "35-39",
+   "01:15:50",
+   61
+  ],
+  [
+   "Gay, Dalston",
+   "SIN",
+   "30-34",
+   "01:16:01",
+   62
+  ],
+  [
+   "Koh, Chuan Hock",
+   "SIN",
+   "40-44",
+   "01:16:26",
+   63
+  ],
+  [
+   "Kamikawa, Eiichiro",
+   "JPN",
+   "40-44",
+   "01:16:28",
+   64
+  ],
+  [
+   "Pandrya, Kevin Adinata",
+   "INA",
+   "35-39",
+   "01:16:32",
+   65
+  ],
+  [
+   "Yamada, Wataru",
+   "JPN",
+   "40-44",
+   "01:16:42",
+   66
+  ],
+  [
+   "Abas, Amirul",
+   "MAS",
+   "30-34",
+   "01:17:01",
+   67
+  ],
+  [
+   "Porle, Brandon",
+   "MAS",
+   "25-29",
+   "01:18:58",
+   68
+  ],
+  [
+   "Verdiaz, Viro",
+   "INA",
+   "16-24",
+   "01:19:04",
+   69
+  ],
+  [
+   "Cheong, Kam Lee",
+   "MAS",
+   "25-29",
+   "01:19:12",
+   70
+  ],
+  [
+   "Negara, Nyoman Dicky Surya",
+   "INA",
+   "30-34",
+   "01:19:15",
+   71
+  ],
+  [
+   "Santos, Spencer",
+   "USA",
+   "30-34",
+   "01:19:31",
+   72
+  ],
+  [
+   "Masse, Kevin",
+   "AUS",
+   "35-39",
+   "01:19:55",
+   73
+  ],
+  [
+   "Tan, Jun Zhi",
+   "SIN",
+   "25-29",
+   "01:20:41",
+   74
+  ],
+  [
+   "Rakas, Bilal",
+   "MAR",
+   "25-29",
+   "01:20:57",
+   75
+  ],
+  [
+   "Wiechert, Michael",
+   "GER",
+   "50-54",
+   "01:21:11",
+   76
+  ],
+  [
+   "Bramastana, Rama Astra",
+   "INA",
+   "30-34",
+   "01:21:59",
+   77
+  ],
+  [
+   "Nguyen, Tuan",
+   "VIE",
+   "35-39",
+   "01:22:18",
+   78
+  ],
+  [
+   "罗, 文海",
+   "CHN",
+   "50-54",
+   "01:22:26",
+   79
+  ],
+  [
+   "wong, chun yin",
+   "HKG",
+   "30-34",
+   "01:23:24",
+   80
+  ],
+  [
+   "WAH, JIA WEI",
+   "MAS",
+   "16-24",
+   "01:24:39",
+   81
+  ],
+  [
+   "Le, Marc",
+   "MAS",
+   "40-44",
+   "01:24:51",
+   82
+  ],
+  [
+   "Phan, Ji Shawn",
+   "MAS",
+   "30-34",
+   "01:25:05",
+   83
+  ],
+  [
+   "mohamed, aziz",
+   "MAS",
+   "35-39",
+   "01:25:15",
+   84
+  ],
+  [
+   "Iskandar, Saiful",
+   "MAS",
+   "30-34",
+   "01:25:53",
+   85
+  ],
+  [
+   "Tan, Wooi Keat",
+   "MAS",
+   "40-44",
+   "01:26:10",
+   86
+  ],
+  [
+   "Chew, Jing Yu",
+   "SIN",
+   "25-29",
+   "01:26:29",
+   87
+  ],
+  [
+   "ONG, YI PING",
+   "MAS",
+   "30-34",
+   "01:26:46",
+   88
+  ],
+  [
+   "Dias, Shaan",
+   "SRI",
+   "30-34",
+   "01:27:37",
+   89
+  ],
+  [
+   "Aris, Khai",
+   "MAS",
+   "25-29",
+   "01:27:54",
+   90
+  ],
+  [
+   "Zahid, Ahmad",
+   "MAS",
+   "25-29",
+   "01:28:18",
+   91
+  ],
+  [
+   "Radzi, Naim",
+   "MAS",
+   "30-34",
+   "01:28:35",
+   92
+  ],
+  [
+   "Kwong, Der Yaw",
+   "MAS",
+   "35-39",
+   "01:28:38",
+   93
+  ],
+  [
+   "Olechnowski, Marcel",
+   "POL",
+   "25-29",
+   "01:29:06",
+   94
+  ],
+  [
+   "Fitri, Mohd",
+   "MAS",
+   "35-39",
+   "01:29:27",
+   95
+  ],
+  [
+   "Liew, Xian",
+   "MAS",
+   "30-34",
+   "01:29:48",
+   96
+  ],
+  [
+   "Syafieq, Mohd",
+   "MAS",
+   "35-39",
+   "01:29:48",
+   97
+  ],
+  [
+   "Pam, Zhen Shen",
+   "MAS",
+   "25-29",
+   "01:29:49",
+   98
+  ],
+  [
+   "Pomford, Phil",
+   "GBR",
+   "50-54",
+   "01:30:19",
+   99
+  ],
+  [
+   "Portilha, ANDRE",
+   "BRA",
+   "50-54",
+   "01:30:22",
+   100
+  ],
+  [
+   "Razali, Amin",
+   "MAS",
+   "25-29",
+   "01:30:26",
+   101
+  ],
+  [
+   "Khoo, Kian Yaik",
+   "MAS",
+   "35-39",
+   "01:31:03",
+   102
+  ],
+  [
+   "zhang, darren",
+   "SIN",
+   "25-29",
+   "01:31:07",
+   103
+  ],
+  [
+   "Shimada, Keishi",
+   "JPN",
+   "35-39",
+   "01:31:33",
+   104
+  ],
+  [
+   "Wongkham, Waruphong",
+   "THA",
+   "25-29",
+   "01:31:33",
+   105
+  ],
+  [
+   "Lee, Max",
+   "SIN",
+   "45-49",
+   "01:31:42",
+   106
+  ],
+  [
+   "ONG, CHEE MANG",
+   "BRU",
+   "45-49",
+   "01:31:57",
+   107
+  ],
+  [
+   "Gusmanto, Andi",
+   "INA",
+   "25-29",
+   "01:32:47",
+   108
+  ],
+  [
+   "Tee, Gary",
+   "MAS",
+   "35-39",
+   "01:33:00",
+   109
+  ],
+  [
+   "Windoe, Augustinus",
+   "INA",
+   "35-39",
+   "01:33:10",
+   110
+  ],
+  [
+   "Franciscus, Timo",
+   "INA",
+   "55-59",
+   "01:33:19",
+   111
+  ],
+  [
+   "A/L Edwin Soundarajh, Edmond Rawin",
+   "MAS",
+   "35-39",
+   "01:33:31",
+   112
+  ],
+  [
+   "Hong, Joseph Jun hang",
+   "MAS",
+   "30-34",
+   "01:33:45",
+   113
+  ],
+  [
+   "Chia, Chek Wei",
+   "SIN",
+   "30-34",
+   "01:33:54",
+   114
+  ],
+  [
+   "Shiyi, Lin",
+   "SIN",
+   "30-34",
+   "01:34:17",
+   115
+  ],
+  [
+   "Pedevilla, Mark",
+   "AUT",
+   "55-59",
+   "01:34:55",
+   116
+  ],
+  [
+   "Aaron Steel, Alex",
+   "MAS",
+   "40-44",
+   "01:35:20",
+   117
+  ],
+  [
+   "Mahbob, Mohamad Iskandar",
+   "MAS",
+   "35-39",
+   "01:35:43",
+   118
+  ],
+  [
+   "Lai, Nicholas",
+   "SIN",
+   "25-29",
+   "01:35:51",
+   119
+  ],
+  [
+   "Abd Hamid, Abd Hanif",
+   "MAS",
+   "40-44",
+   "01:36:05",
+   120
+  ],
+  [
+   "Yap, Choon Hooi",
+   "MAS",
+   "40-44",
+   "01:36:27",
+   121
+  ],
+  [
+   "Korbel, Karsten",
+   "GER",
+   "50-54",
+   "01:36:41",
+   122
+  ],
+  [
+   "Chia, Zacharias",
+   "SIN",
+   "30-34",
+   "01:37:03",
+   123
+  ],
+  [
+   "LIU, ZHIYONG",
+   "SIN",
+   "40-44",
+   "01:37:08",
+   124
+  ],
+  [
+   "Tam Chee Yuan, Justin",
+   "MAS",
+   "25-29",
+   "01:37:10",
+   125
+  ],
+  [
+   "Yong, Leung Kwong Richard",
+   "HKG",
+   "55-59",
+   "01:37:20",
+   126
+  ],
+  [
+   "Khairudin, Johan Amirul",
+   "MAS",
+   "25-29",
+   "01:37:21",
+   127
+  ],
+  [
+   "Bin Mohamad Pisol, Mohamad Taufiq",
+   "MAS",
+   "30-34",
+   "01:37:39",
+   128
+  ],
+  [
+   "Syafiq, Aqrabin",
+   "MAS",
+   "16-24",
+   "01:37:44",
+   129
+  ],
+  [
+   "Al sadat, Alif",
+   "MAS",
+   "25-29",
+   "01:37:46",
+   130
+  ],
+  [
+   "Munir, Fadzeel",
+   "MAS",
+   "35-39",
+   "01:37:47",
+   131
+  ],
+  [
+   "Ang, Shaw Hong",
+   "MAS",
+   "30-34",
+   "01:38:03",
+   132
+  ],
+  [
+   "YASIN, AFIQ",
+   "MAS",
+   "30-34",
+   "01:38:11",
+   133
+  ],
+  [
+   "Ezmir, Ezzat",
+   "MAS",
+   "25-29",
+   "01:38:58",
+   134
+  ],
+  [
+   "Hu, William",
+   "SIN",
+   "35-39",
+   "01:39:10",
+   135
+  ],
+  [
+   "Aoyama, Yuichi",
+   "JPN",
+   "40-44",
+   "01:39:19",
+   136
+  ],
+  [
+   "Noordin, Hakimi",
+   "MAS",
+   "25-29",
+   "01:39:41",
+   137
+  ],
+  [
+   "Choo, Kin Huat",
+   "MAS",
+   "35-39",
+   "01:39:48",
+   138
+  ],
+  [
+   "Tan, Chit Sian",
+   "SIN",
+   "35-39",
+   "01:39:51",
+   139
+  ],
+  [
+   "Muhammad, Ammierul",
+   "MAS",
+   "30-34",
+   "01:40:17",
+   140
+  ],
+  [
+   "Chan Min, Aung",
+   "SIN",
+   "30-34",
+   "01:40:59",
+   141
+  ],
+  [
+   "Suwarno, Pribadi",
+   "INA",
+   "16-24",
+   "01:41:07",
+   142
+  ],
+  [
+   "Lim, Chuin Sien",
+   "MAS",
+   "40-44",
+   "01:41:20",
+   143
+  ],
+  [
+   "TAN, JIN HAN",
+   "SIN",
+   "25-29",
+   "01:42:16",
+   144
+  ],
+  [
+   "Ip, Curtis",
+   "HKG",
+   "40-44",
+   "01:42:30",
+   145
+  ],
+  [
+   "Chhun, David",
+   "CAM",
+   "30-34",
+   "01:42:49",
+   146
+  ],
+  [
+   "Rahardjo, Ryan",
+   "INA",
+   "35-39",
+   "01:42:59",
+   147
+  ],
+  [
+   "CHAU, TECK YEOW",
+   "MAS",
+   "40-44",
+   "01:43:01",
+   148
+  ],
+  [
+   "Nyam, Jeremy",
+   "MAS",
+   "50-54",
+   "01:43:45",
+   149
+  ],
+  [
+   "Lim, Kee Kiat",
+   "MAS",
+   "30-34",
+   "01:43:51",
+   150
+  ],
+  [
+   "Sue, Yung Jen",
+   "MAS",
+   "30-34",
+   "01:43:56",
+   151
+  ],
+  [
+   "Muharam, Irvan",
+   "INA",
+   "35-39",
+   "01:43:58",
+   152
+  ],
+  [
+   "Faliq, Mohamad Faliq",
+   "MAS",
+   "35-39",
+   "01:44:01",
+   153
+  ],
+  [
+   "Mohammad, Ahmad shah mirza",
+   "MAS",
+   "25-29",
+   "01:44:09",
+   154
+  ],
+  [
+   "Wong, Clement",
+   "MAS",
+   "30-34",
+   "01:44:19",
+   155
+  ],
+  [
+   "Zakaria, Muhamad Syukor",
+   "MAS",
+   "35-39",
+   "01:44:22",
+   156
+  ],
+  [
+   "Rahman, Hafiz",
+   "MAS",
+   "40-44",
+   "01:45:09",
+   157
+  ],
+  [
+   "Bao, Rongxin",
+   "CHN",
+   "40-44",
+   "01:45:51",
+   158
+  ],
+  [
+   "Shafiee, Salman",
+   "MAS",
+   "25-29",
+   "01:46:24",
+   159
+  ],
+  [
+   "PING SENG, KEE",
+   "MAS",
+   "25-29",
+   "01:46:30",
+   160
+  ],
+  [
+   "Azhari, Muhammad Faris",
+   "MAS",
+   "25-29",
+   "01:47:45",
+   161
+  ],
+  [
+   "RAMLI, RANDY",
+   "MAS",
+   "35-39",
+   "01:49:16",
+   162
+  ],
+  [
+   "Sholeh, Muhamad",
+   "INA",
+   "30-34",
+   "01:49:53",
+   163
+  ],
+  [
+   "Low, Kenneth",
+   "MAS",
+   "45-49",
+   "01:50:19",
+   164
+  ],
+  [
+   "Saret, Amiel Gavin",
+   "PHI",
+   "25-29",
+   "01:51:07",
+   165
+  ],
+  [
+   "Manjit Singh, Arjan Singh",
+   "MAS",
+   "35-39",
+   "01:51:38",
+   166
+  ],
+  [
+   "Fernando, Timmie",
+   "INA",
+   "30-34",
+   "01:51:40",
+   167
+  ],
+  [
+   "Tuah, Saiful",
+   "BRU",
+   "45-49",
+   "01:52:19",
+   168
+  ],
+  [
+   "Sharill, Haziq Emieril",
+   "MAS",
+   "25-29",
+   "01:52:35",
+   169
+  ],
+  [
+   "AZRI, TAUFIK",
+   "MAS",
+   "35-39",
+   "01:52:45",
+   170
+  ],
+  [
+   "SOH, CHEE HONG",
+   "MAS",
+   "30-34",
+   "01:53:12",
+   171
+  ],
+  [
+   "RAHMAN, SOFIAN",
+   "SIN",
+   "45-49",
+   "01:53:45",
+   172
+  ],
+  [
+   "Saim, Syahmi",
+   "MAS",
+   "30-34",
+   "01:53:48",
+   173
+  ],
+  [
+   "Alfornandy, Kevin",
+   "INA",
+   "25-29",
+   "01:53:59",
+   174
+  ],
+  [
+   "Poh, Jerry Cheng Joo",
+   "SIN",
+   "45-49",
+   "01:54:11",
+   175
+  ],
+  [
+   "Tsang, Douglas",
+   "SIN",
+   "25-29",
+   "01:54:34",
+   176
+  ],
+  [
+   "Ahmad Fadzil, Ahmad Zhafri",
+   "MAS",
+   "40-44",
+   "01:55:07",
+   177
+  ],
+  [
+   "Pang, Rong Qian",
+   "MAS",
+   "30-34",
+   "01:55:50",
+   178
+  ],
+  [
+   "Mongkolsuksri, Meepoom",
+   "THA",
+   "40-44",
+   "01:56:00",
+   179
+  ],
+  [
+   "Abdullah, Helmi",
+   "BRU",
+   "35-39",
+   "01:56:01",
+   180
+  ],
+  [
+   "AKMAL, ZAFRI",
+   "MAS",
+   "25-29",
+   "01:56:10",
+   181
+  ],
+  [
+   "Salassa, Maico",
+   "INA",
+   "35-39",
+   "01:56:37",
+   182
+  ],
+  [
+   "Boarotto, Ricardo",
+   "POR",
+   "55-59",
+   "01:56:42",
+   183
+  ],
+  [
+   "Shahrizam, Fadlan Amirul",
+   "MAS",
+   "16-24",
+   "01:56:47",
+   184
+  ],
+  [
+   "Ngeow, Nicholas",
+   "SIN",
+   "30-34",
+   "01:57:15",
+   185
+  ],
+  [
+   "Chong, Maximilian Vui Liang",
+   "MAS",
+   "35-39",
+   "01:58:01",
+   186
+  ],
+  [
+   "LIM, MING HUI VINCENT",
+   "SIN",
+   "35-39",
+   "01:59:07",
+   187
+  ],
+  [
+   "Loo, Hoi Loong",
+   "MAS",
+   "30-34",
+   "01:59:15",
+   188
+  ],
+  [
+   "Joseph, Benjamin",
+   "MAS",
+   "30-34",
+   "01:59:28",
+   189
+  ],
+  [
+   "Kee, Huai liang",
+   "MAS",
+   "40-44",
+   "01:59:40",
+   190
+  ],
+  [
+   "Tan, Danial",
+   "MAS",
+   "35-39",
+   "01:59:45",
+   191
+  ],
+  [
+   "Yong Zhong, Wong",
+   "MAS",
+   "25-29",
+   "02:01:33",
+   192
+  ],
+  [
+   "Danial, Adam",
+   "MAS",
+   "25-29",
+   "02:01:34",
+   193
+  ],
+  [
+   "Teo, Wei Yang",
+   "SIN",
+   "30-34",
+   "02:01:41",
+   194
+  ],
+  [
+   "NG, YOON SIN",
+   "MAS",
+   "30-34",
+   "02:01:57",
+   195
+  ],
+  [
+   "Bakare, Ahmed",
+   "NGR",
+   "45-49",
+   "02:02:12",
+   196
+  ],
+  [
+   "Talha, Kamarul",
+   "MAS",
+   "30-34",
+   "02:02:52",
+   197
+  ],
+  [
+   "Quezon, Adam",
+   "MAS",
+   "35-39",
+   "02:03:22",
+   198
+  ],
+  [
+   "CHUNG, DERRICK",
+   "MAS",
+   "35-39",
+   "02:04:06",
+   199
+  ],
+  [
+   "Yeo, Zee",
+   "SIN",
+   "35-39",
+   "02:06:26",
+   200
+  ],
+  [
+   "Ali, Ariffin",
+   "BRU",
+   "35-39",
+   "02:06:40",
+   201
+  ],
+  [
+   "Ting, Yonghan",
+   "SIN",
+   "45-49",
+   "02:07:10",
+   202
+  ],
+  [
+   "Mohamad Zin, Muhammad Khairi",
+   "MAS",
+   "35-39",
+   "02:07:13",
+   203
+  ],
+  [
+   "Ng, Choon Yean",
+   "MAS",
+   "45-49",
+   "02:07:43",
+   204
+  ],
+  [
+   "Shahul Hameed, Muhammad Irfan",
+   "MAS",
+   "35-39",
+   "02:08:02",
+   205
+  ],
+  [
+   "Siew, Wai Loong",
+   "MAS",
+   "25-29",
+   "02:08:27",
+   206
+  ],
+  [
+   "Azman, Rashidy",
+   "MAS",
+   "30-34",
+   "02:10:05",
+   207
+  ],
+  [
+   "Wan Abu Bakar, Wan Kamal Azlan",
+   "MAS",
+   "50-54",
+   "02:12:40",
+   208
+  ],
+  [
+   "SAADON, ISKANDAR",
+   "SIN",
+   "45-49",
+   "02:14:36",
+   209
+  ],
+  [
+   "Mohd Noh, Ameer Aqif",
+   "MAS",
+   "35-39",
+   "02:17:03",
+   210
+  ],
+  [
+   "Ng, Choon Keith",
+   "MAS",
+   "40-44",
+   "02:19:26",
+   211
+  ],
+  [
+   "Chiang, Chun Wai",
+   "MAS",
+   "45-49",
+   "02:20:06",
+   212
+  ],
+  [
+   "azam, azim",
+   "MAS",
+   "30-34",
+   "02:21:32",
+   213
+  ],
+  [
+   "Siang Hui, Vincent Chia",
+   "MAS",
+   "30-34",
+   "02:22:42",
+   214
+  ],
+  [
+   "Tan, Chin Sik",
+   "MAS",
+   "35-39",
+   "02:24:17",
+   215
+  ],
+  [
+   "Ahmad, Ariff",
+   "MAS",
+   "16-24",
+   "02:24:48",
+   216
+  ],
+  [
+   "Mahdar, Muhammad Ali Bin",
+   "SIN",
+   "45-49",
+   "02:25:33",
+   217
+  ],
+  [
+   "Sim Hong Heng, Lionel",
+   "SIN",
+   "50-54",
+   "02:26:34",
+   218
+  ],
+  [
+   "Heng, T",
+   "CAM",
+   "35-39",
+   "02:28:47",
+   219
+  ],
+  [
+   "Teoh, Alexander",
+   "MAS",
+   "35-39",
+   "02:37:05",
+   220
+  ],
+  [
+   "Nathanael, Nathanael",
+   "INA",
+   "25-29",
+   "02:38:43",
+   221
+  ],
+  [
+   "CHUAN, HUI HOO",
+   "MAS",
+   "55-59",
+   "02:40:14",
+   222
+  ],
+  [
+   "udin, deni",
+   "MAS",
+   "40-44",
+   "02:40:48",
+   223
+  ],
+  [
+   "SUFFREE, FAIZ",
+   "BRU",
+   "25-29",
+   "02:41:25",
+   224
+  ],
+  [
+   "Terence, Ang Yang Ding",
+   "SIN",
+   "35-39",
+   "02:41:40",
+   225
+  ],
+  [
+   "BIN AZMI, MUHAMMAD FIRDAUS",
+   "MAS",
+   "40-44",
+   "02:41:51",
+   226
+  ],
+  [
+   "SHIRAISHI, NAOHITO",
+   "JPN",
+   "50-54",
+   "02:49:37",
+   227
+  ],
+  [
+   "Sayed Iskandar, Sayed Daniel",
+   "MAS",
+   "25-29",
+   "02:53:22",
+   228
+  ],
+  [
+   "Haji Abdul Rahman, Mohammad Zul Hijrah",
+   "BRU",
+   "35-39",
+   "02:54:48",
+   229
+  ],
+  [
+   "Aizat, Adhwa",
+   "MAS",
+   "25-29",
+   "02:55:49",
+   230
+  ],
+  [
+   "Tee, Kevin",
+   "MAS",
+   "45-49",
+   "02:56:35",
+   231
+  ],
+  [
+   "Lim, C H",
+   "MAS",
+   "35-39",
+   "03:00:14",
+   232
+  ],
+  [
+   "BIN AHMAD SHAMSUL BAHARIN, AMIRUL HAKIM",
+   "MAS",
+   "30-34",
+   "03:58:39",
+   233
+  ],
+  [
+   "BIN KAMARUDIN, AMAR YASIER",
+   "MAS",
+   "25-29",
+   "03:59:19",
+   234
+  ]
+ ],
+ "otherRaces": {
+  "Ploj, Alen": [
+   [
+    "2026 Dublin",
+    "00:54:52",
+    1
+   ],
+   [
+    "2026 Budapest",
+    "00:55:04",
+    3
+   ],
+   [
+    "2026 Gdansk",
+    "00:57:02",
+    1
+   ],
+   [
+    "2026 Maastricht",
+    "00:57:04",
+    4
+   ],
+   [
+    "2026 Tenerife",
+    "00:58:11",
+    3
+   ],
+   [
+    "2026 Phoenix",
+    "00:54:22",
+    null
+   ],
+   [
+    "2025 Dublin",
+    "00:55:19",
+    null
+   ],
+   [
+    "2025 Stockholm",
+    "00:55:21",
+    null
+   ],
+   [
+    "2025 Berlin",
+    "00:55:42",
+    null
+   ],
+   [
+    "2025 Melbourne",
+    "00:55:53",
+    null
+   ],
+   [
+    "2025 Stuttgart",
+    "00:55:58",
+    null
+   ],
+   [
+    "2026 Berlin",
+    "00:56:31",
+    null
+   ],
+   [
+    "2025 Barcelona",
+    "00:57:58",
+    null
+   ],
+   [
+    "2025 Maastricht",
+    "00:58:10",
+    null
+   ],
+   [
+    "2024 Marseille",
+    "00:58:24",
+    null
+   ],
+   [
+    "2024 Poznan",
+    "00:58:28",
+    null
+   ],
+   [
+    "2026 Rimini",
+    "00:58:38",
+    null
+   ],
+   [
+    "2026 EMEA",
+    "00:58:47",
+    null
+   ],
+   [
+    "2026 World",
+    "00:58:52",
+    null
+   ],
+   [
+    "2024 Milan",
+    "01:00:05",
+    null
+   ],
+   [
+    "2024 HYROX",
+    "01:00:42",
+    null
+   ],
+   [
+    "2024 Rimini",
+    "01:00:57",
+    null
+   ],
+   [
+    "2024 Köln",
+    "01:01:01",
+    null
+   ],
+   [
+    "2024 Gdansk",
+    "01:02:35",
+    null
+   ]
+  ],
+  "Heck, Gabriel": [
+   [
+    "2026 Beijing",
+    "00:55:56",
+    1
+   ],
+   [
+    "2026 Jakarta",
+    "00:56:15",
+    1
+   ],
+   [
+    "2026 Hong",
+    "00:55:17",
+    null
+   ],
+   [
+    "2026 Shanghai",
+    "00:56:11",
+    null
+   ],
+   [
+    "2026 AMERICAS",
+    "00:56:19",
+    null
+   ],
+   [
+    "2025 Bangkok",
+    "00:56:47",
+    null
+   ],
+   [
+    "2025 Shanghai",
+    "00:57:16",
+    null
+   ],
+   [
+    "2024 Incheon",
+    "00:57:22",
+    null
+   ],
+   [
+    "2024 Hong",
+    "00:57:43",
+    null
+   ],
+   [
+    "2025 Shenzhen",
+    "00:57:49",
+    null
+   ],
+   [
+    "2025 Malaga",
+    "00:57:57",
+    null
+   ],
+   [
+    "2025 HYROX",
+    "00:58:12",
+    null
+   ],
+   [
+    "2024 Incheon",
+    "00:58:50",
+    null
+   ],
+   [
+    "2024 Singapore",
+    "00:59:01",
+    null
+   ],
+   [
+    "2026 Bangkok",
+    "00:59:31",
+    null
+   ],
+   [
+    "2025 Beijing",
+    "00:59:46",
+    null
+   ],
+   [
+    "2025 Chicago",
+    "01:00:07",
+    null
+   ],
+   [
+    "2024 Washington",
+    "01:01:27",
+    null
+   ],
+   [
+    "2023 Singapur",
+    "01:04:34",
+    null
+   ]
+  ],
+  "Pareja, Alberto": [
+   [
+    "2026 Barcelona",
+    "00:58:23",
+    14
+   ],
+   [
+    "2026 Valencia",
+    "00:58:54",
+    13
+   ],
+   [
+    "2026 Rome",
+    "01:00:34",
+    15
+   ],
+   [
+    "2026 Tenerife",
+    "01:01:54",
+    8
+   ],
+   [
+    "2026 Bologna",
+    "00:59:04",
+    null
+   ],
+   [
+    "2026 Berlin",
+    "00:59:57",
+    null
+   ],
+   [
+    "2026 Bilbao",
+    "01:04:50",
+    null
+   ]
+  ],
+  "Algret, Pierre": [
+   [
+    "2026 Singapore",
+    "00:58:22",
+    3
+   ],
+   [
+    "2026 Seoul",
+    "01:00:01",
+    2
+   ],
+   [
+    "2026 Taipei",
+    "00:58:21",
+    null
+   ],
+   [
+    "2025 Incheon",
+    "00:58:54",
+    null
+   ],
+   [
+    "2026 World",
+    "00:59:54",
+    null
+   ],
+   [
+    "2025 Beijing",
+    "01:00:16",
+    null
+   ],
+   [
+    "2025 HYROX",
+    "01:01:58",
+    null
+   ],
+   [
+    "2026 Bangkok",
+    "01:01:59",
+    null
+   ],
+   [
+    "2024 Perth",
+    "01:03:03",
+    null
+   ],
+   [
+    "2025 Bangkok",
+    "01:03:45",
+    null
+   ],
+   [
+    "2024 Singapore",
+    "01:09:08",
+    null
+   ]
+  ],
+  "TUCK, LEE": [
+   [
+    "2026 London Excel",
+    "00:58:51",
+    38
+   ],
+   [
+    "2026 Dublin",
+    "01:02:32",
+    36
+   ],
+   [
+    "2026 Istanbul",
+    "01:00:06",
+    null
+   ],
+   [
+    "2026 Glasgow",
+    "01:00:25",
+    null
+   ],
+   [
+    "2026 ?",
+    "01:01:01",
+    null
+   ],
+   [
+    "2024 Manchester",
+    "01:01:52",
+    null
+   ],
+   [
+    "2026 APAC",
+    "01:02:01",
+    null
+   ],
+   [
+    "2026 Cardiff",
+    "01:02:15",
+    null
+   ],
+   [
+    "2024 HYROX",
+    "01:03:01",
+    null
+   ],
+   [
+    "2023 London",
+    "01:03:56",
+    null
+   ],
+   [
+    "2024 Glasgow",
+    "01:04:38",
+    null
+   ],
+   [
+    "2026 Manchester",
+    "01:04:39",
+    null
+   ],
+   [
+    "2026 Manchester",
+    "01:11:49",
+    null
+   ],
+   [
+    "2023 Birmingham",
+    "01:13:32",
+    null
+   ]
+  ],
+  "Page, Cameron": [
+   [
+    "2026 Sanya",
+    "01:02:01",
+    3
+   ],
+   [
+    "2026 Singapore",
+    "00:59:49",
+    7
+   ],
+   [
+    "2026 Beijing",
+    "01:03:45",
+    18
+   ],
+   [
+    "2026 Jakarta",
+    "01:02:41",
+    9
+   ],
+   [
+    "2026 Bangkok",
+    "01:05:15",
+    null
+   ],
+   [
+    "2026 Osaka",
+    "01:07:06",
+    null
+   ],
+   [
+    "2026 World",
+    "01:07:44",
+    null
+   ]
+  ],
+  "Rutten, Tyler": [
+   [
+    "2025 London",
+    "01:00:32",
+    null
+   ],
+   [
+    "2025 Dublin",
+    "01:01:21",
+    null
+   ],
+   [
+    "2026 Turin",
+    "01:02:17",
+    null
+   ],
+   [
+    "2026 Bangkok",
+    "01:02:51",
+    null
+   ],
+   [
+    "2026 Jakarta",
+    "01:03:29",
+    null
+   ],
+   [
+    "2026 Manchester",
+    "01:03:55",
+    null
+   ],
+   [
+    "2025 Barcelona",
+    "01:05:46",
+    null
+   ],
+   [
+    "2025 Birmingham",
+    "01:06:13",
+    null
+   ],
+   [
+    "2025 Malaga",
+    "01:07:43",
+    null
+   ],
+   [
+    "2025 Bilbao",
+    "01:07:59",
+    null
+   ],
+   [
+    "2025 Cardiff",
+    "01:08:10",
+    null
+   ],
+   [
+    "2024 Amsterdam",
+    "01:13:04",
+    null
+   ]
+  ],
+  "Graham, Jamieson": [
+   [
+    "2026 Beijing",
+    "01:06:55",
+    32
+   ]
+  ],
+  "Kuroyanagi, Kazuma": [
+   [
+    "2026 Seoul",
+    "01:01:09",
+    5
+   ],
+   [
+    "2026 Chiba",
+    "01:02:40",
+    9
+   ],
+   [
+    "2026 Bangkok",
+    "01:04:13",
+    null
+   ],
+   [
+    "2026 Osaka",
+    "01:05:11",
+    null
+   ],
+   [
+    "2026 Shanghai",
+    "01:06:35",
+    null
+   ],
+   [
+    "2026 World",
+    "01:07:49",
+    null
+   ],
+   [
+    "2025 Hong",
+    "01:08:36",
+    null
+   ],
+   [
+    "2025 Yokohama",
+    "01:09:02",
+    null
+   ],
+   [
+    "2025 Incheon",
+    "01:10:14",
+    null
+   ]
+  ],
+  "Gough, Samuel": [
+   [
+    "2026 Singapore",
+    "01:02:32",
+    19
+   ],
+   [
+    "2026 Bangkok",
+    "01:04:09",
+    9
+   ]
+  ],
+  "Vrublevskyi, Maksym": [
+   [
+    "2026 Beijing",
+    "01:07:41",
+    38
+   ],
+   [
+    "2026 Jakarta",
+    "01:10:05",
+    29
+   ],
+   [
+    "2025 Singapore",
+    "01:05:15",
+    null
+   ],
+   [
+    "2026 Bangkok",
+    "01:07:02",
+    null
+   ],
+   [
+    "2025 Bangkok",
+    "01:12:35",
+    null
+   ]
+  ],
+  "Vogeley, Max-Ludwig": [
+   [
+    "2026 Bologna",
+    "01:05:25",
+    null
+   ]
+  ],
+  "Tjandra, Standy": [
+   [
+    "2026 Jakarta",
+    "01:09:41",
+    28
+   ]
+  ],
+  "王, 瑟": [
+   [
+    "2026 Boston",
+    "01:05:29",
+    40
+   ]
+  ],
+  "Ng, Wai Ka": [
+   [
+    "2026 Shenzhen",
+    "01:05:05",
+    9
+   ],
+   [
+    "2026 Taipei",
+    "01:05:45",
+    null
+   ],
+   [
+    "2026 Wuhan",
+    "01:06:23",
+    null
+   ],
+   [
+    "2025 Beijing",
+    "01:07:23",
+    null
+   ],
+   [
+    "2025 Shanghai",
+    "01:08:00",
+    null
+   ],
+   [
+    "2026 Osaka",
+    "01:08:26",
+    null
+   ],
+   [
+    "2026 Hong",
+    "01:08:53",
+    null
+   ],
+   [
+    "2025 Hong",
+    "01:09:53",
+    null
+   ],
+   [
+    "2026 World",
+    "01:14:16",
+    null
+   ],
+   [
+    "2025 Shenzhen",
+    "01:14:53",
+    null
+   ]
+  ],
+  "Davaasuren, Altanbagana": [
+   [
+    "2026 Chengdu",
+    "01:15:04",
+    45
+   ]
+  ],
+  "Khublaryan, Davit": [
+   [
+    "2026 Singapore",
+    "01:04:42",
+    24
+   ],
+   [
+    "2026 Jakarta",
+    "01:05:18",
+    16
+   ],
+   [
+    "2026 Osaka",
+    "01:05:07",
+    null
+   ],
+   [
+    "2025 Singapore",
+    "01:05:29",
+    null
+   ],
+   [
+    "2025 Beijing",
+    "01:06:59",
+    null
+   ]
+  ],
+  "Peruzzo, Tiago": [
+   [
+    "2026 Singapore",
+    "01:05:22",
+    31
+   ],
+   [
+    "2026 Mumbai",
+    "01:06:31",
+    9
+   ],
+   [
+    "2026 Beijing",
+    "01:07:33",
+    37
+   ],
+   [
+    "2026 World",
+    "01:08:53",
+    null
+   ],
+   [
+    "2025 Rio",
+    "01:10:49",
+    null
+   ],
+   [
+    "2025 Sao",
+    "01:20:01",
+    null
+   ],
+   [
+    "2026 Puebla",
+    "01:21:01",
+    null
+   ]
+  ],
+  "Mohd Pittli, Mohd Saddam": [
+   [
+    "2026 Jakarta",
+    "01:06:21",
+    18
+   ],
+   [
+    "2025 Singapore",
+    "01:08:23",
+    null
+   ]
+  ],
+  "Gayer, Patrick": [
+   [
+    "2026 Cairo",
+    "01:07:55",
+    38
+   ],
+   [
+    "2026 Hamburg",
+    "01:09:08",
+    114
+   ],
+   [
+    "2026 Athens",
+    "01:06:22",
+    66
+   ],
+   [
+    "2026 Istanbul",
+    "01:04:39",
+    31
+   ],
+   [
+    "2025 Stuttgart",
+    "01:05:42",
+    null
+   ],
+   [
+    "2026 Sankt",
+    "01:06:57",
+    null
+   ],
+   [
+    "2025 Hamburg",
+    "01:07:44",
+    null
+   ],
+   [
+    "2026 Berlin",
+    "01:08:14",
+    null
+   ],
+   [
+    "2026 World",
+    "01:08:34",
+    null
+   ],
+   [
+    "2024 Frankfurt",
+    "01:09:01",
+    null
+   ],
+   [
+    "2025 Karlsruhe",
+    "01:10:00",
+    null
+   ],
+   [
+    "2023 Hannover",
+    "01:10:30",
+    null
+   ],
+   [
+    "2024 HYROX",
+    "01:12:48",
+    null
+   ],
+   [
+    "2023 Frankfurt",
+    "01:14:06",
+    null
+   ],
+   [
+    "2025 Chicago",
+    "01:14:43",
+    null
+   ],
+   [
+    "2022 Frankfurt",
+    "01:17:14",
+    null
+   ]
+  ],
+  "Lutz, Marcel": [
+   [
+    "2026 Sanya",
+    "01:10:10",
+    29
+   ],
+   [
+    "2026 Abu Dhabi",
+    "01:07:35",
+    37
+   ],
+   [
+    "2026 Singapore",
+    "01:12:21",
+    null
+   ],
+   [
+    "2026 World",
+    "01:13:08",
+    null
+   ],
+   [
+    "2025 Singapore",
+    "01:14:41",
+    null
+   ],
+   [
+    "2025 Beijing",
+    "01:47:26",
+    null
+   ]
+  ],
+  "Kelly, Joseph": [
+   [
+    "2026 Sydney",
+    "01:10:29",
+    186
+   ]
+  ],
+  "Akanoa, Cody": [
+   [
+    "2026 Sydney",
+    "01:09:10",
+    156
+   ],
+   [
+    "2025 Sydney",
+    "01:10:13",
+    null
+   ],
+   [
+    "2026 Auckland",
+    "01:16:47",
+    null
+   ]
+  ],
+  "Coomber Pill, Tyler": [
+   [
+    "2026 Sanya",
+    "01:04:52",
+    10
+   ],
+   [
+    "2026 Perth",
+    "01:02:25",
+    34
+   ],
+   [
+    "2026 Jakarta",
+    "01:04:08",
+    14
+   ],
+   [
+    "2026 Bangkok",
+    "01:13:02",
+    null
+   ],
+   [
+    "2025 Melbourne",
+    "01:17:59",
+    null
+   ]
+  ],
+  "Graser, Lukas": [
+   [
+    "2026 Singapore",
+    "01:02:22",
+    18
+   ],
+   [
+    "2026 Beijing",
+    "01:06:27",
+    29
+   ],
+   [
+    "2026 Chiba",
+    "01:06:55",
+    20
+   ],
+   [
+    "2026 Jakarta",
+    "01:03:13",
+    10
+   ],
+   [
+    "2025 Singapore",
+    "01:02:32",
+    null
+   ],
+   [
+    "2026 Taipei",
+    "01:02:55",
+    null
+   ],
+   [
+    "2025 Bangkok",
+    "01:04:37",
+    null
+   ],
+   [
+    "2026 Bangkok",
+    "01:10:49",
+    null
+   ],
+   [
+    "2025 Chicago",
+    "01:14:21",
+    null
+   ]
+  ],
+  "Hardy, Kendrick": [
+   [
+    "2026 Jakarta",
+    "01:10:21",
+    31
+   ]
+  ],
+  "Kudo, Taishiro": [
+   [
+    "2026 Chiba",
+    "01:08:48",
+    30
+   ],
+   [
+    "2026 Jakarta",
+    "01:12:41",
+    44
+   ],
+   [
+    "2026 Taipei",
+    "01:16:05",
+    null
+   ]
+  ],
+  "Sandomenico, Alessandro": [
+   [
+    "2026 Singapore",
+    "01:11:02",
+    56
+   ],
+   [
+    "2026 Turin",
+    "01:16:09",
+    null
+   ],
+   [
+    "2026 Singapore",
+    "01:17:07",
+    null
+   ]
+  ],
+  "Mazhar, Aly": [
+   [
+    "2026 Cairo",
+    "01:06:51",
+    34
+   ],
+   [
+    "2026 Abu Dhabi",
+    "01:11:50",
+    62
+   ],
+   [
+    "2026 Athens",
+    "01:05:50",
+    63
+   ],
+   [
+    "2026 Istanbul",
+    "01:05:33",
+    38
+   ],
+   [
+    "2026 Warsaw",
+    "01:05:27",
+    null
+   ],
+   [
+    "2026 Barcelona",
+    "01:07:15",
+    null
+   ],
+   [
+    "2026 Berlin",
+    "01:07:17",
+    null
+   ],
+   [
+    "2026 Lisbon",
+    "01:09:05",
+    null
+   ]
+  ],
+  "Chacon, Louis": [
+   [
+    "2026 Taipei",
+    "01:05:12",
+    null
+   ],
+   [
+    "2025 Singapore",
+    "01:15:17",
+    null
+   ]
+  ],
+  "Elliott, Aaron": [
+   [
+    "2026 Sydney",
+    "01:05:35",
+    85
+   ],
+   [
+    "2026 Brisbane",
+    "01:09:36",
+    null
+   ],
+   [
+    "2025 Melbourne",
+    "01:11:59",
+    null
+   ],
+   [
+    "2026 Auckland",
+    "01:15:25",
+    null
+   ],
+   [
+    "2024 Sydney",
+    "01:15:46",
+    null
+   ]
+  ],
+  "Weir, Mikey": [
+   [
+    "2026 Bangkok",
+    "01:14:07",
+    null
+   ]
+  ],
+  "Saidani, Tanguy": [
+   [
+    "2026 Jakarta",
+    "01:09:39",
+    27
+   ],
+   [
+    "2026 Hong",
+    "01:08:11",
+    null
+   ],
+   [
+    "2026 Shanghai",
+    "01:08:13",
+    null
+   ],
+   [
+    "2026 Osaka",
+    "01:08:25",
+    null
+   ],
+   [
+    "2026 Bangkok",
+    "01:10:01",
+    null
+   ],
+   [
+    "2024 Singapore",
+    "01:12:02",
+    null
+   ],
+   [
+    "2024 Incheon",
+    "01:12:11",
+    null
+   ],
+   [
+    "2025 Bangkok",
+    "01:17:20",
+    null
+   ]
+  ],
+  "Thongprathum, Suthiphong": [
+   [
+    "2026 Bangkok",
+    "01:17:38",
+    null
+   ]
+  ],
+  "Jung, Wonjoon": [
+   [
+    "2026 Singapore",
+    "01:15:00",
+    77
+   ],
+   [
+    "2026 Hamburg",
+    "01:00:58",
+    26
+   ],
+   [
+    "2026 Beijing",
+    "01:02:31",
+    11
+   ],
+   [
+    "2025 Shenzhen",
+    "01:01:55",
+    null
+   ],
+   [
+    "2026 Incheon",
+    "01:02:03",
+    null
+   ],
+   [
+    "2026 Hong",
+    "01:04:05",
+    null
+   ],
+   [
+    "2025 Incheon",
+    "01:09:39",
+    null
+   ]
+  ],
+  "CHOI, MINHO": [
+   [
+    "2026 Seoul",
+    "01:09:54",
+    42
+   ],
+   [
+    "2026 Beijing",
+    "01:11:02",
+    50
+   ],
+   [
+    "2026 Osaka",
+    "01:10:32",
+    null
+   ]
+  ],
+  "Gaydon, James Richard": [
+   [
+    "2026 Singapore",
+    "01:08:53",
+    43
+   ],
+   [
+    "2026 Jakarta",
+    "01:10:19",
+    30
+   ]
+  ],
+  "Martin, Bill": [
+   [
+    "2026 Taipei",
+    "01:07:33",
+    null
+   ],
+   [
+    "2025 HYROX",
+    "01:11:17",
+    null
+   ],
+   [
+    "2024 Taipeh",
+    "01:13:37",
+    null
+   ],
+   [
+    "2025 Chicago",
+    "01:17:45",
+    null
+   ]
+  ],
+  "Gunawan, Greg Gonzalles": [
+   [
+    "2026 Singapore",
+    "01:11:50",
+    null
+   ],
+   [
+    "2025 Singapore",
+    "01:13:22",
+    null
+   ]
+  ],
+  "Tan, Jaw Tzuu": [
+   [
+    "2026 Osaka",
+    "01:17:05",
+    null
+   ],
+   [
+    "2025 HYROX",
+    "01:18:44",
+    null
+   ]
+  ],
+  "Dunn, Nick": [
+   [
+    "2025 Singapore",
+    "01:22:35",
+    null
+   ],
+   [
+    "2026 Singapore",
+    "01:26:10",
+    null
+   ]
+  ],
+  "Rosario, Alex gabriel": [
+   [
+    "2026 Sanya",
+    "01:13:24",
+    48
+   ],
+   [
+    "2026 Beijing",
+    "01:14:33",
+    72
+   ]
+  ],
+  "Dirscherl, Christian": [
+   [
+    "2026 Singapore",
+    "01:14:02",
+    69
+   ],
+   [
+    "2026 Bangkok",
+    "01:13:44",
+    28
+   ],
+   [
+    "2025 Singapore",
+    "01:15:58",
+    null
+   ],
+   [
+    "2026 World",
+    "01:16:10",
+    null
+   ],
+   [
+    "2026 Bangkok",
+    "01:17:38",
+    null
+   ],
+   [
+    "2025 Chicago",
+    "01:18:47",
+    null
+   ],
+   [
+    "2026 Singapore",
+    "01:19:00",
+    null
+   ],
+   [
+    "2024 Singapore",
+    "01:20:36",
+    null
+   ],
+   [
+    "2025 Bangkok",
+    "01:20:40",
+    null
+   ]
+  ],
+  "Fischer, Dominik": [
+   [
+    "2026 Beijing",
+    "01:17:55",
+    95
+   ],
+   [
+    "2026 Jakarta",
+    "01:19:24",
+    67
+   ],
+   [
+    "2026 Bangkok",
+    "01:39:37",
+    null
+   ]
+  ],
+  "Chanhom, Jeremy": [
+   [
+    "2026 Bangkok",
+    "01:21:40",
+    41
+   ],
+   [
+    "2026 Bangkok",
+    "01:24:14",
+    null
+   ],
+   [
+    "2026 Singapore",
+    "01:27:34",
+    null
+   ]
+  ],
+  "Kawashima, Masahiro": [
+   [
+    "2026 Seoul",
+    "01:13:02",
+    59
+   ],
+   [
+    "2026 Chiba",
+    "01:13:01",
+    52
+   ],
+   [
+    "2026 Bengaluru",
+    "01:14:34",
+    null
+   ],
+   [
+    "2025 Bangkok",
+    "01:18:25",
+    null
+   ],
+   [
+    "2026 Shanghai",
+    "01:25:03",
+    null
+   ],
+   [
+    "2025 Chicago",
+    "01:25:18",
+    null
+   ]
+  ],
+  "Lim, Melvin": [
+   [
+    "2026 Singapore",
+    "01:13:10",
+    66
+   ],
+   [
+    "2026 Hong",
+    "01:17:03",
+    null
+   ],
+   [
+    "2026 Singapore",
+    "01:18:32",
+    null
+   ],
+   [
+    "2025 Bangkok",
+    "01:19:03",
+    null
+   ],
+   [
+    "2025 Singapore",
+    "01:24:33",
+    null
+   ],
+   [
+    "2026 Incheon",
+    "01:41:45",
+    null
+   ]
+  ],
+  "Ongkowijaya, Sebastian": [
+   [
+    "2026 Jakarta",
+    "01:15:58",
+    53
+   ]
+  ],
+  "Hruska, Tomas": [
+   [
+    "2026 Gdansk",
+    "01:17:14",
+    134
+   ],
+   [
+    "2026 Bangkok",
+    "01:18:05",
+    32
+   ],
+   [
+    "2026 World",
+    "01:16:28",
+    null
+   ],
+   [
+    "2026 Wuhan",
+    "01:20:55",
+    null
+   ],
+   [
+    "2026 Taipei",
+    "01:21:23",
+    null
+   ],
+   [
+    "2026 Bangkok",
+    "01:22:44",
+    null
+   ]
+  ],
+  "Bolzico, Nico": [
+   [
+    "2026 Jakarta",
+    "01:12:31",
+    42
+   ]
+  ],
+  "Gay, Dalston": [
+   [
+    "2025 Bangkok",
+    "01:24:39",
+    null
+   ],
+   [
+    "2026 Bengaluru",
+    "01:24:51",
+    null
+   ]
+  ],
+  "Koh, Chuan Hock": [
+   [
+    "2026 Shenzhen",
+    "01:13:58",
+    42
+   ],
+   [
+    "2026 Chengdu",
+    "01:20:11",
+    69
+   ],
+   [
+    "2025 Incheon",
+    "01:17:32",
+    null
+   ],
+   [
+    "2026 Singapore",
+    "01:20:23",
+    null
+   ],
+   [
+    "2025 Singapore",
+    "01:20:36",
+    null
+   ],
+   [
+    "2025 Beijing",
+    "01:23:51",
+    null
+   ]
+  ],
+  "Kamikawa, Eiichiro": [
+   [
+    "2026 Singapore",
+    "01:16:52",
+    84
+   ]
+  ],
+  "Pandrya, Kevin Adinata": [
+   [
+    "2026 Jakarta",
+    "01:14:48",
+    49
+   ]
+  ],
+  "Yamada, Wataru": [
+   [
+    "2026 Beijing",
+    "01:23:36",
+    147
+   ]
+  ],
+  "Porle, Brandon": [
+   [
+    "2023 Singapur",
+    "01:44:14",
+    null
+   ]
+  ],
+  "Verdiaz, Viro": [
+   [
+    "2026 Jakarta",
+    "01:35:23",
+    117
+   ]
+  ],
+  "Cheong, Kam Lee": [
+   [
+    "2026 Taipei",
+    "01:16:59",
+    null
+   ],
+   [
+    "2025 HYROX",
+    "01:25:56",
+    null
+   ],
+   [
+    "2024 Taipeh",
+    "01:30:41",
+    null
+   ]
+  ],
+  "Santos, Spencer": [
+   [
+    "2026 Jakarta",
+    "01:21:47",
+    78
+   ]
+  ],
+  "Masse, Kevin": [
+   [
+    "2026 Bangkok",
+    "01:28:03",
+    null
+   ]
+  ],
+  "Tan, Jun Zhi": [
+   [
+    "2025 Singapore",
+    "01:32:28",
+    null
+   ]
+  ],
+  "Rakas, Bilal": [
+   [
+    "2026 Bangkok",
+    "01:40:14",
+    null
+   ]
+  ],
+  "Wiechert, Michael": [
+   [
+    "2026 Jakarta",
+    "01:19:26",
+    68
+   ]
+  ],
+  "Nguyen, Tuan": [
+   [
+    "2026 Dallas",
+    "01:19:20",
+    199
+   ],
+   [
+    "2026 Mexico City",
+    "01:40:57",
+    262
+   ]
+  ],
+  "mohamed, aziz": [
+   [
+    "2025 Bangkok",
+    "01:41:20",
+    null
+   ]
+  ],
+  "Iskandar, Saiful": [
+   [
+    "2026 Hong",
+    "01:29:54",
+    null
+   ],
+   [
+    "2026 Shanghai",
+    "01:32:32",
+    null
+   ]
+  ],
+  "Tan, Wooi Keat": [
+   [
+    "2026 Sanya",
+    "01:26:52",
+    106
+   ],
+   [
+    "2026 Gujarat",
+    "01:21:35",
+    40
+   ],
+   [
+    "2026 Bengaluru",
+    "01:28:00",
+    null
+   ],
+   [
+    "2025 Bangkok",
+    "01:30:24",
+    null
+   ]
+  ],
+  "ONG, YI PING": [
+   [
+    "2025 Bangkok",
+    "01:34:52",
+    null
+   ]
+  ],
+  "Aris, Khai": [
+   [
+    "2025 Bangkok",
+    "01:49:34",
+    null
+   ]
+  ],
+  "Radzi, Naim": [
+   [
+    "2025 Singapore",
+    "01:21:30",
+    null
+   ],
+   [
+    "2025 Bangkok",
+    "01:23:58",
+    null
+   ]
+  ],
+  "Kwong, Der Yaw": [
+   [
+    "2026 Jakarta",
+    "01:31:16",
+    101
+   ]
+  ],
+  "Fitri, Mohd": [
+   [
+    "2026 Incheon",
+    "01:36:09",
+    null
+   ],
+   [
+    "2025 Singapore",
+    "01:42:33",
+    null
+   ]
+  ],
+  "Liew, Xian": [
+   [
+    "2026 Singapore",
+    "01:31:06",
+    146
+   ],
+   [
+    "2026 Hong",
+    "01:28:42",
+    null
+   ]
+  ],
+  "Portilha, ANDRE": [
+   [
+    "2026 Gujarat",
+    "01:39:27",
+    96
+   ]
+  ],
+  "zhang, darren": [
+   [
+    "2025 Seoul",
+    "01:36:17",
+    null
+   ]
+  ],
+  "Shimada, Keishi": [
+   [
+    "2026 Osaka",
+    "01:25:01",
+    null
+   ]
+  ],
+  "Lee, Max": [
+   [
+    "2026 Delhi",
+    "01:37:55",
+    82
+   ]
+  ],
+  "Tee, Gary": [
+   [
+    "2026 Singapore",
+    "01:34:05",
+    163
+   ],
+   [
+    "2026 Bangkok",
+    "01:39:58",
+    null
+   ]
+  ],
+  "Abd Hamid, Abd Hanif": [
+   [
+    "2025 Yokohama",
+    "01:28:18",
+    null
+   ],
+   [
+    "2024 Melbourne",
+    "01:28:40",
+    null
+   ],
+   [
+    "2025 Bangkok",
+    "01:38:36",
+    null
+   ]
+  ],
+  "Tam Chee Yuan, Justin": [
+   [
+    "2026 Hong",
+    "01:39:01",
+    null
+   ]
+  ],
+  "Yong, Leung Kwong Richard": [
+   [
+    "2026 Beijing",
+    "01:35:38",
+    224
+   ]
+  ],
+  "Munir, Fadzeel": [
+   [
+    "2026 Singapore",
+    "01:48:05",
+    203
+   ],
+   [
+    "2026 Jakarta",
+    "01:35:39",
+    118
+   ],
+   [
+    "2025 Singapore",
+    "01:33:20",
+    null
+   ],
+   [
+    "2024 Singapore",
+    "01:38:41",
+    null
+   ],
+   [
+    "2025 Bangkok",
+    "01:39:07",
+    null
+   ]
+  ],
+  "TAN, JIN HAN": [
+   [
+    "2026 Singapore",
+    "01:54:27",
+    null
+   ]
+  ],
+  "Rahardjo, Ryan": [
+   [
+    "2026 Singapore",
+    "01:27:22",
+    129
+   ],
+   [
+    "2026 Bordeaux",
+    "01:32:04",
+    435
+   ],
+   [
+    "2026 Jakarta",
+    "01:31:57",
+    103
+   ],
+   [
+    "2026 Paris",
+    "01:35:35",
+    null
+   ]
+  ],
+  "Nyam, Jeremy": [
+   [
+    "2026 Dubai",
+    "01:47:54",
+    214
+   ],
+   [
+    "2026 Beijing",
+    "01:53:59",
+    300
+   ],
+   [
+    "2026 Perth",
+    "01:47:27",
+    280
+   ]
+  ],
+  "SOH, CHEE HONG": [
+   [
+    "2026 Singapore",
+    "01:45:59",
+    199
+   ]
+  ],
+  "RAHMAN, SOFIAN": [
+   [
+    "2024 Singapore",
+    "01:44:40",
+    null
+   ]
+  ],
+  "Boarotto, Ricardo": [
+   [
+    "2026 Bangkok",
+    "02:02:55",
+    112
+   ]
+  ],
+  "Teo, Wei Yang": [
+   [
+    "2026 Singapore",
+    "02:02:18",
+    null
+   ]
+  ],
+  "Yeo, Zee": [
+   [
+    "2026 Singapore",
+    "02:15:38",
+    276
+   ]
+  ],
+  "Ali, Ariffin": [
+   [
+    "2025 Bangkok",
+    "01:54:19",
+    null
+   ]
+  ],
+  "Ting, Yonghan": [
+   [
+    "2026 Singapore",
+    "02:03:36",
+    null
+   ]
+  ],
+  "Wan Abu Bakar, Wan Kamal Azlan": [
+   [
+    "2026 Bangkok",
+    "02:11:34",
+    121
+   ],
+   [
+    "2026 Jakarta",
+    "02:08:40",
+    168
+   ],
+   [
+    "2025 Singapore",
+    "02:25:09",
+    null
+   ]
+  ],
+  "SAADON, ISKANDAR": [
+   [
+    "2024 Incheon",
+    "02:13:45",
+    null
+   ]
+  ],
+  "Mohd Noh, Ameer Aqif": [
+   [
+    "2026 Shanghai",
+    "01:59:00",
+    null
+   ]
+  ],
+  "Ng, Choon Keith": [
+   [
+    "2026 Sanya",
+    "02:25:46",
+    181
+   ],
+   [
+    "2026 Singapore",
+    "02:23:26",
+    282
+   ]
+  ],
+  "Heng, T": [
+   [
+    "2026 Hong",
+    "02:27:46",
+    null
+   ]
+  ],
+  "CHUAN, HUI HOO": [
+   [
+    "2026 Singapore",
+    "03:07:09",
+    null
+   ]
+  ],
+  "BIN AZMI, MUHAMMAD FIRDAUS": [
+   [
+    "2026 Jakarta",
+    "02:31:44",
+    180
+   ]
+  ],
+  "SHIRAISHI, NAOHITO": [
+   [
+    "2026 Chiba",
+    "02:28:36",
+    293
+   ],
+   [
+    "2026 Jakarta",
+    "02:31:52",
+    181
+   ],
+   [
+    "2026 Bangkok",
+    "02:07:50",
+    null
+   ]
+  ]
+ }
+}
