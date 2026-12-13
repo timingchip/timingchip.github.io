@@ -13,7 +13,7 @@
   var ICON_SEARCH = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>';
 
   // 国コード（大会の表記）→ 国旗ファイル名
-  var ISO = { SLO: "si", USA: "us", ESP: "es", FRA: "fr", MAS: "my", AUS: "au", GBR: "gb", NZL: "nz", JPN: "jp", UKR: "ua", GER: "de", INA: "id", KOR: "kr", BRU: "bn", CHN: "cn", HKG: "hk", MGL: "mn", BRA: "br", SUI: "ch", COK: "ck", ITA: "it", EGY: "eg", THA: "th", SIN: "sg", IRL: "ie", PHI: "ph", CZE: "cz", VIE: "vn", MAR: "ma", SRI: "lk", POL: "pl", COL: "co", SWE: "se", AUT: "at", CAM: "kh", NGR: "ng", POR: "pt" };
+  var ISO = { SLO: "si", USA: "us", ESP: "es", FRA: "fr", MAS: "my", AUS: "au", GBR: "gb", NZL: "nz", JPN: "jp", UKR: "ua", GER: "de", INA: "id", KOR: "kr", BRU: "bn", CHN: "cn", HKG: "hk", MGL: "mn", BRA: "br", SUI: "ch", COK: "ck", ITA: "it", EGY: "eg", THA: "th", SIN: "sg", IRL: "ie", PHI: "ph", CZE: "cz", VIE: "vn", MAR: "ma", SRI: "lk", POL: "pl", COL: "co", SWE: "se", AUT: "at", CAM: "kh", NGR: "ng", POR: "pt", CAN: "ca", ENG: "gb-eng", TUR: "tr", PER: "pe", TPE: "tw" };
   var FLAGS = window.__FLAGS__ || null; // build.js が1ファイル版に埋め込む
   function flagSrc(iso) { return (FLAGS && FLAGS[iso]) || "flags/" + iso + ".svg"; }
   function flagImg(code) {
@@ -170,6 +170,7 @@
         wave: [["", "全出走"]].concat(waves.map(function (k) { var p = k.split("|"); return [k, startLabel({ date: p[0], time: p[1] })]; })),
         ag: [["", "全年齢"]].concat(ags.map(function (g) { return [g, g]; }))
       };
+      if (!waves.length) waveBtn.hidden = true;
       var openKey = null;
       function showOpts(key) {
         if (openKey === key) { openKey = null; opts.hidden = true; return; }
