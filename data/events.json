@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "events": [
     {
       "id": "kuala-lumpur-2026",
@@ -9,6 +9,15 @@
         "pro-men"
       ],
       "flag": "my"
+    },
+    {
+      "id": "chiba-2026",
+      "name": "Chiba 2026",
+      "dates": "8/7–8/9",
+      "divisions": [
+        "pro-men"
+      ],
+      "flag": "jp"
     },
     {
       "id": "paris-2026",
@@ -117,6 +126,33 @@
     "Bordeaux": "BOD",
     "Boston": "BOS",
     "Brisbane": "BNE",
-    "Budapest": "BUD"
+    "Budapest": "BUD",
+    "Osaka": "OSA",
+    "Incheon": "ICN",
+    "Seoul": "SEL",
+    "Yokohama": "YOK",
+    "Taipei": "TPE",
+    "Jakarta": "JKT",
+    "Sydney": "SYD",
+    "Melbourne": "MEL",
+    "Perth": "PER",
+    "Auckland": "AKL",
+    "Singapore": "SIN",
+    "Düsseldorf": "DUS",
+    "Sharjah": "SHJ",
+    "Johannesburg": "JNB",
+    "New York": "NYC",
+    "Las Vegas": "LAS",
+    "Delhi": "DEL",
+    "Mumbai": "BOM",
+    "Wuhan": "WUH",
+    "Glasgow": "GLA",
+    "Dublin": "DUB",
+    "Utrecht": "UTR",
+    "Atlanta": "ATL",
+    "Athens": "ATH",
+    "Rimini": "RMI",
+    "Anaheim": "ANA",
+    "Karlsruhe": "KAE"
   }
 }
